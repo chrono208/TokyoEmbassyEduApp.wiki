@@ -1,3 +1,13 @@
+## 02.12.2021
+<h2>What you are doing this week?</h2>
+ The past couple of weeks I built and touched up the webscraper.
+
+<h2>What are you going to do next week?</h2>
+ Assuming we have consensus on the events page, I will then move on to the registration or faq page.
+
+<h2>Any blockers?</h2>
+ My own skillset, the school education has a major priority, typical procrastination. Other than the normal or typical blockers, I'd say progress is starting to pick up as I am increasingly more comfortable with the android studio layout and design methods.
+
 ## 08.10.2021
 <h2>What you are doing this week?</h2>
  This week I downloaded android studio. I tested a few simple designs and functionalities. After testing and learning the IDE, I built the first two pages of the application. The hardest part was figuring out the button code. Turns out... on August 23rd, Android pushed new syntax for their Koltin code which made every tutorial video and forum board outdated. After reading their new documentation, I was able to finally get the buttons to click and navigate to new pages as intended.
