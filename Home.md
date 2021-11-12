@@ -1,3 +1,14 @@
+## 11.12.2021
+<h2>What you are doing this week?</h2>
+ Reformating events page.
+
+<h2>What are you going to do next week?</h2>
+ Start working on firebase for a backend with registration.
+
+<h2>Any blockers?</h2>
+ Normal blockers, unit testing bugs, and fixing the code.
+
+
 ## 02.12.2021
 <h2>What you are doing this week?</h2>
  The past couple of weeks I built and touched up the webscraper.
@@ -7,6 +18,7 @@
 
 <h2>Any blockers?</h2>
  My own skillset, the school education has a major priority, typical procrastination. Other than the normal or typical blockers, I'd say progress is starting to pick up as I am increasingly more comfortable with the android studio layout and design methods.
+
 
 ## 08.10.2021
 <h2>What you are doing this week?</h2>
