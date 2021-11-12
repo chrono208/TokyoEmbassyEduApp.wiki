@@ -3,7 +3,7 @@
  Reformating events page.
 
 <h2>What are you going to do next week?</h2>
- Start working on firebase for a backend with registration.
+ Start working on firebase for a backend with registration. Deployment tests.
 
 <h2>Any blockers?</h2>
  Normal blockers, unit testing bugs, and fixing the code.
