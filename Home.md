@@ -1,5 +1,15 @@
 ## 11.12.2021
 <h2>What you are doing this week?</h2>
+ Unit testing.
+
+<h2>What are you going to do next week?</h2>
+ Thanksgiving.
+
+<h2>Any blockers?</h2>
+Final projects are due this week. About to go into winter break and going to have a lot of free time to catch up slow progress from finals/Thanksgiving break.
+
+## 11.12.2021
+<h2>What you are doing this week?</h2>
  Reformating events page.
 
 <h2>What are you going to do next week?</h2>
